@@ -1,0 +1,24 @@
+:root {
+  /* Primary Colors from Logo */
+  --primary-purple: #662D91;  /* Deep Purple from logo */
+  --primary-green: #8DC63F;   /* Bright Green from logo */
+  
+  /* Supporting Colors */
+  --dark-purple: #4A1D6A;     /* Darker shade of purple for hover states */
+  --light-green: #A2D165;     /* Lighter shade of green for hover states */
+  --white: #FFFFFF;
+  --black: #1A1A1A;
+  --gray: #F5F5F5;
+  
+  /* Text Colors */
+  --text-dark: #333333;
+  --text-light: #FFFFFF;
+  --text-gray: #666666;
+  
+  /* Functional Colors */
+  --link-color: var(--primary-purple);
+  --link-hover: var(--dark-purple);
+  --button-bg: var(--primary-purple);
+  --button-hover: var(--dark-purple);
+  --section-bg: var(--gray);
+} 
