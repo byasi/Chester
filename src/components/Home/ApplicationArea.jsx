@@ -2,7 +2,7 @@ import React from 'react';
 
 const ApplicationArea = () => {
     return (
-        <div className="application-area pt-150 pb-140" data-background="assets/img/gallery/section_bg03.jpg">
+        <div className="application-area pt-150 pb-140" data-background="src/assets/img/gallery/section_bg03.jpg">
             <div className="container">
                 <div className="row justify-content-center">
                     <div className="col-lg-6 col-md-10">
