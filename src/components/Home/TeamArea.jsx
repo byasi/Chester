@@ -1,4 +1,5 @@
 import React from 'react';
+import teamMembers from '../../database/teamData';
 
 const TeamArea = () => {
     return (
@@ -14,24 +15,25 @@ const TeamArea = () => {
                     </div>
                 </div>
                 <div className="row">
-                    <div className="col-lg-3 col-md-4 col-sm-6">
-                        <div className="single-team mb-30">
-                            <div className="team-img">
-                                <img src="src/assets/img/gallery/home_blog1.png" alt="" />
-                                {/* Blog Social */}
-                                <div className="team-social">
-                                    <li><a href="#"><i className="fab fa-facebook-f"></i></a></li>
-                                    <li><a href="#"><i className="fab fa-twitter"></i></a></li>
-                                    <li><a href="#"><i className="fas fa-globe"></i></a></li>
+                    {teamMembers.map(member => (
+                        <div key={member.id} className="col-lg-3 col-md-4 col-sm-6">
+                            <div className="single-team mb-30">
+                                <div className="team-img">
+                                    <img src={member.image} alt={member.name} />
+                                    {/* Blog Social */}
+                                    <div className="team-social">
+                                        <li><a href={member.socialLinks.facebook}><i className="fab fa-facebook-f"></i></a></li>
+                                        <li><a href={member.socialLinks.twitter}><i className="fab fa-twitter"></i></a></li>
+                                        <li><a href={member.socialLinks.website}><i className="fas fa-globe"></i></a></li>
+                                    </div>
+                                </div>
+                                <div className="team-caption">
+                                    <h3><a href="#">{member.name}</a></h3>
+                                    <p>{member.role}</p>
                                 </div>
                             </div>
-                            <div className="team-caption">
-                                <h3><a href="#">Bruce Roberts</a></h3>
-                                <p>Volunteer leader</p>
-                            </div>
                         </div>
-                    </div>
-                    {/* Additional team members would be similar */}
+                    ))}
                 </div>
             </div>
         </div>
