@@ -30,23 +30,6 @@ export const Header = () => {
                           <Link to="/services">Services</Link>
                         </li>
                         <li>
-                          <Link to="/blog">Blog</Link>
-                          <ul className="submenu">
-                            <li>
-                              <Link to="/blog">Blog</Link>
-                            </li>
-                            <li>
-                              <Link to="/blog_details">Blog Details</Link>
-                            </li>
-                            <li>
-                              <Link to="/elements">Element</Link>
-                            </li>
-                            <li>
-                              <Link to="/apply">Apply Now</Link>
-                            </li>
-                          </ul>
-                        </li>
-                        <li>
                           <Link to="/contact">Contact</Link>
                         </li>
                       </ul>
