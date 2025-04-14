@@ -3,11 +3,14 @@ import { Link } from 'react-router-dom';
 import services from '../../database/servicesData';
 
 export const Services = () => {
-    return (
-        <div className="services-area pt-150 pb-150" data-background="./assets/img/gallery/section_bg02.jpg">
-            <div className="container">
-                <div className="row justify-content-center">
-                    <div className="col-lg-6 col-md-10">
+  return (
+    <div
+      className="services-area pt-150 pb-150"
+      style={{ backgroundImage: "url('./assets/images/section_bg02.jpg')" }}
+    >
+      <div className="container">
+        <div className="row justify-content-center">
+          <div className="col-lg-6 col-md-10">
                         <div className="section-tittle text-center mb-80">
                             <span>Services that we are providing</span>
                             <h2>High Performance Services For All Industries.</h2>
