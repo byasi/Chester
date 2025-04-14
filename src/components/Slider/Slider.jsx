@@ -26,7 +26,7 @@ export const Slider = () => {
               </Link>
             </div>
             <div className="hero__img">
-              <img src="./assets/img/hero/hero_img.jpg" alt="" />
+              <img src="./assets/images/hero_big.jpg" alt="" />
             </div>
           </div>
         </div>
@@ -35,7 +35,7 @@ export const Slider = () => {
         <div className="footer-wrapper">
           <div className="single-caption">
             <div className="single-img">
-              <img src="./assets/img/hero/hero_footer.png" alt="" />
+              <img src="./assets/images/hero_small.jpg" alt="" />
             </div>
           </div>
           <div className="single-caption">

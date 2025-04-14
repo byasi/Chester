@@ -7,7 +7,7 @@ const SupportCompany = () => {
                 <div className="row align-items-center">
                     <div className="col-xl-6 col-lg-6">
                         <div className="support-location-img mb-50">
-                            <img src="./assets/img/gallery/single2.jpg" alt="" />
+                            <img src="./assets/images/single1.jpg" alt="" />
                             <div className="support-img-cap">
                                 <span>Since 1992</span>
                             </div>
