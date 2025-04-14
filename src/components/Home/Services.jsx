@@ -4,7 +4,7 @@ import services from '../../database/servicesData';
 
 export const Services = () => {
     return (
-        <div className="services-area pt-150 pb-150" data-background="src/assets/img/gallery/section_bg02.jpg">
+        <div className="services-area pt-150 pb-150" data-background="./assets/img/gallery/section_bg02.jpg">
             <div className="container">
                 <div className="row justify-content-center">
                     <div className="col-lg-6 col-md-10">

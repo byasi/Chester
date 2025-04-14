@@ -17,10 +17,10 @@ export const About = () => {
                 <div className="col-lg-6 col-md-12">
                     <div className="about-img ">
                         <div className="about-font-img d-none d-lg-block">
-                            <img src="src/assets/img/gallery/about2.png" alt="" />
+                            <img src="./assets/img/gallery/about2.png" alt="" />
                         </div>
                         <div className="about-back-img ">
-                            <img src="src/assets/img/gallery/about1.png" alt="" />
+                            <img src="./assets/img/gallery/about1.png" alt="" />
                         </div>
                     </div>
                 </div>
