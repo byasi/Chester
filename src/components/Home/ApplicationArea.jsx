@@ -5,7 +5,7 @@ const ApplicationArea = () => {
     <div
       className="application-area pt-150 pb-140"
       style={{
-        backgroundImage: "url('./assets/img/gallery/section_bg03.jpg')",
+        backgroundImage: "url('./assets/images/bg1.png')",
       }}
     >
       <div className="container">

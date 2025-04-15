@@ -10,7 +10,7 @@ export const Header = () => {
               <div className="col-xl-2 col-lg-2 col-md-1">
                 <div className="logo">
                   <Link to="/">
-                    <img src="./assets/images/chester.png" alt="" />
+                    <img src="./assets/images/chester.png" alt=""  height={100} />
                     {/* <h4>Chester</h4> */}
                   </Link>
                 </div>
