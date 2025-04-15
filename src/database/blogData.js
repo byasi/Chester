@@ -1,18 +1,18 @@
 const blogs = [
     {
         id: 1,
-        title: "The advent of pesticides brought in its benefits and pitfalls.",
-        date: "January 28, 2020",
-        author: "Steve",
-        image: "./assets/img/gallery/blog1.png",
+        title: "",
+        date: "",
+        author: "",
+        image: "./assets/images/blog1.jpg",
         detailLink: "blog_details.html",
     },
     {
         id: 2,
-        title: "Understanding the Impact of Blockchain Technology in Agriculture",
-        date: "March 15, 2020",
-        author: "John Doe",
-        image: "./assets/img/gallery/blog2.png",
+        title: "",
+        date: "",
+        author: "",
+        image: "./assets/images/bg.jpg",
         detailLink: "blog_details.html",
     },
     // Add more blogs as needed

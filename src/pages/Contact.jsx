@@ -81,8 +81,8 @@ export const ContactPage = () => {
                   <i className="ti-home"></i>
                 </span>
                 <div className="media-body">
-                  <h3>Buttonwood, California.</h3>
-                  <p>Rosemead, CA 91770</p>
+                  <h3>Mukono – UCU Road,</h3>
+                  <p>Behind Police P.O. Box. 151520 Mukono</p>
                 </div>
               </div>
               <div className="media contact-info">
@@ -90,7 +90,7 @@ export const ContactPage = () => {
                   <i className="ti-tablet"></i>
                 </span>
                 <div className="media-body">
-                  <h3>+1 253 565 2365</h3>
+                  <h3>+256- 704559113</h3>
                   <p>Mon to Fri 9am to 6pm</p>
                 </div>
               </div>
@@ -99,7 +99,7 @@ export const ContactPage = () => {
                   <i className="ti-email"></i>
                 </span>
                 <div className="media-body">
-                  <h3>support@colorlib.com</h3>
+                  <h3>chesterinvestments00@gmail.com</h3>
                   <p>Send us your query anytime!</p>
                 </div>
               </div>

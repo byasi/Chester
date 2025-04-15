@@ -37,7 +37,7 @@ export const Header = () => {
                   </div>
                   <div className="header-right-btn f-right d-none d-lg-block">
                     <a href="#" className="btn header-btn">
-                      +880.762.009.00{" "}
+                    +256-704-559-113
                     </a>
                   </div>
                 </div>

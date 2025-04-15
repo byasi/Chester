@@ -9,8 +9,8 @@ const Blog = () => {
                     <div className="col-lg-7 col-md-10">
                         {/* Section Title */}
                         <div className="section-tittle text-center mb-70">
-                            <span>News from our latest blog</span>
-                            <h2>News from around the world selected by us.</h2>
+                            <span>Some of Our staff working</span>
+                            <h2>Below are some of our dear staff members</h2>
                         </div>
                     </div>
                 </div>
@@ -25,7 +25,7 @@ const Blog = () => {
                                 <div className="blog-captions">
                                     <span>{blog.date}</span>
                                     <h2><a href={blog.detailLink}>{blog.title}</a></h2>
-                                    <p>by {blog.author}</p>
+                                    {/* <p>by {blog.author}</p> */}
                                 </div>
                             </div>
                         </div>

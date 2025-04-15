@@ -1,7 +1,6 @@
 import React from 'react';
-import teamMembers from '../../database/teamData';
 
-const TeamArea = () => {
+const TeamArea = ({teamMembers}) => {
     return (
         <div className="team-area section-padding30">
             <div className="container">

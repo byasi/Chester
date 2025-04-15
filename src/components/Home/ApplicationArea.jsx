@@ -20,37 +20,7 @@ const ApplicationArea = () => {
         </div>
         <div className="row justify-content-center">
           <div className="col-lg-9 col-xl-8">
-            {/* Hero form */}
-            <form action="#" className="search-box">
-              <div className="select-form">
-                <div className="select-itms">
-                  <select name="select" id="select1">
-                    <option value="">Select Amount</option>
-                    <option value="">$120</option>
-                    <option value="">$700</option>
-                    <option value="">$750</option>
-                    <option value="">$250</option>
-                  </select>
-                </div>
-              </div>
-              <div className="select-form">
-                <div className="select-itms">
-                  <select name="select" id="select1">
-                    <option value="">Duration Month</option>
-                    <option value="">7 Days</option>
-                    <option value="">10 Days</option>
-                    <option value="">14 Days Days</option>
-                    <option value="">20 Days</option>
-                  </select>
-                </div>
-              </div>
-              <div className="input-form">
-                <input type="text" placeholder="Return Amount" />
-              </div>
-              <div className="search-form">
-                <a href="#">Apply for Loan</a>
-              </div>
-            </form>
+          
           </div>
         </div>
       </div>

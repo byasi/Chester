@@ -11,7 +11,7 @@ export const Footer = () => {
                                 <div className="single-footer-caption mb-50">
                                     <div className="single-footer-caption mb-30">
                                         <div className="footer-logo">
-                                            <Link to="/"><img src="assets/img/logo/logo2_footer.png" alt="" /></Link>
+                                            <Link to="/">Chester</Link>
                                         </div>
                                         <div className="footer-pera">
                                             <p>Heaven fruitful doesn't over lesser days appear creeping seasons so behold bearing</p>
@@ -25,14 +25,12 @@ export const Footer = () => {
                                         <h4>Quick Link</h4>
                                         <ul>
                                             <li><Link to="/about">About</Link></li>
-                                            <li><Link to="/offers">Offers & Discounts</Link></li>
-                                            <li><Link to="/coupons">Get Coupon</Link></li>
                                             <li><Link to="/contact">Contact Us</Link></li>
                                         </ul>
                                     </div>
                                 </div>
                             </div>
-                            <div className="col-xl-2 col-lg-3 col-md-4 col-sm-6">
+                            {/* <div className="col-xl-2 col-lg-3 col-md-4 col-sm-6">
                                 <div className="single-footer-caption mb-50">
                                     <div className="footer-tittle">
                                         <h4>New Products</h4>
@@ -44,16 +42,16 @@ export const Footer = () => {
                                         </ul>
                                     </div>
                                 </div>
-                            </div>
+                            </div> */}
                             <div className="col-xl-3 col-lg-3 col-md-4 col-sm-6">
                                 <div className="single-footer-caption mb-50">
                                     <div className="footer-tittle">
                                         <h4>Support</h4>
                                         <ul>
-                                            <li><Link to="/faq">Frequently Asked Questions</Link></li>
-                                            <li><Link to="/terms">Terms & Conditions</Link></li>
-                                            <li><Link to="/privacy">Privacy Policy</Link></li>
-                                            <li><Link to="/report">Report a Payment Issue</Link></li>
+                                            <li><Link to="#">Frequently Asked Questions</Link></li>
+                                            <li><Link to="#">Terms & Conditions</Link></li>
+                                            <li><Link to="#">Privacy Policy</Link></li>
+                                            <li><Link to="#">Report a Payment Issue</Link></li>
                                         </ul>
                                     </div>
                                 </div>
