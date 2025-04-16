@@ -1,7 +1,24 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { Hero } from "../components/Hero/Hero";
+import emailjs from '@emailjs/browser';
 
 export const ContactPage = () => {
+  const form = useRef();
+
+  const sendEmail = (e) => {
+    e.preventDefault();
+
+    emailjs.sendForm('service_cuwqrk7', 'template_k9p505u', form.current, {
+      publicKey:'qfhEajyDWNhN2nBet'
+    })
+      .then((result) => {
+        console.log(result.text);
+        alert('Message sent successfully');
+      }, (error) => {
+        console.log(error.text);
+        alert('Message not sent');
+      });
+  };
   return (
     <div>
       <Hero title="Contact" />
@@ -14,6 +31,8 @@ export const ContactPage = () => {
             </div>
             <div className="col-lg-8">
               <form
+                ref={form}
+                onSubmit={sendEmail}
                 className="form-contact contact_form"
                 id="contactForm"
                 noValidate
