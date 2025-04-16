@@ -1,15 +1,15 @@
 import { Hero } from "../components/Hero/Hero"
 import { About } from "../components/Home/About"
-import Blog from "../components/Home/Blog"
+// import Blog from "../components/Home/Blog"
 import SupportCompany  from "../components/Home/SupportCompany"
 import TeamArea from "../components/Home/TeamArea"
-import Testimonial from "../components/Home/Testimonial"
+// import Testimonial from "../components/Home/Testimonial"
 import teamMembers from '../database/teamData';
 
 const aboutusinfo = {
     title: "Building a Brighter financial Future & Good Support.",
     sample: "Chester investment Ltd was registered as a company in 2016. Was licenced as a Non Deposit Taking Microfinance Institution in 2020 It has only 8 Share Holders with a governing body of 4 Executive It has grown from 1 staff since 2016 to 12 staffs todate Grown from portfolio of 3.000.000UGX 2016 to 550.000.000Ugx todate.",
-    smallText: "We have 1.159 members and 1.005 borrowers todate Offers loan size from 200.000UGX to 3.000.000UGX",
+    smallText: "We have 1.159 members and 1.005 borrowers todate Offers loan size from 200.000UGX to 3.000.000UGX. We have 2 branches Mukono Head Offices and Kireka Branch.",
     readMore: false,
     smallImage: './assets/images/about.jpg',
     bigImage: "./assets/images/about2.jpg"
