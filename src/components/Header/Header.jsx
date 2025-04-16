@@ -26,10 +26,10 @@ export const Header = () => {
                   <div className="main-menu f-right d-none d-lg-block">
                     <nav>
                       <ul id="navigation">
-                        <li className="active"><Link to="/">Home</Link></li>
-                        <li><Link to="/about">About</Link></li>
-                        <li><Link to="/services">Services</Link></li>
-                        <li><Link to="/contact">Contact</Link></li>
+                        <li className={window.location.pathname === '/' ? 'active' : ''}><Link to="/">Home</Link></li>
+                        <li className={window.location.pathname === '/about' ? 'active' : ''}><Link to="/about">About</Link></li>
+                        <li className={window.location.pathname === '/services' ? 'active' : ''}><Link to="/services">Services</Link></li>
+                        <li className={window.location.pathname === '/contact' ? 'active' : ''}><Link to="/contact">Contact</Link></li>
                       </ul>
                     </nav>
                   </div>
