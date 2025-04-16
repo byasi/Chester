@@ -1,12 +1,13 @@
-import React, { useRef } from 'react';
+import React, { useRef, useState } from 'react';
 import { Hero } from "../components/Hero/Hero";
 import emailjs from '@emailjs/browser';
 
 export const ContactPage = () => {
   const form = useRef();
-
+  const [isLoading, setIsLoading] = useState(false);
   const sendEmail = (e) => {
     e.preventDefault();
+    setIsLoading(true); 
 
     emailjs.sendForm('service_cuwqrk7', 'template_k9p505u', form.current, {
       publicKey:'qfhEajyDWNhN2nBet'
@@ -14,9 +15,11 @@ export const ContactPage = () => {
       .then((result) => {
         console.log(result.text);
         alert('Message sent successfully');
+        setIsLoading(false);
       }, (error) => {
         console.log(error.text);
         alert('Message not sent');
+        setIsLoading(false);
       });
   };
   return (
@@ -88,8 +91,9 @@ export const ContactPage = () => {
                   <button
                     type="submit"
                     className="button-contactForm boxed-btn"
+                    disabled={isLoading}
                   >
-                    Send
+                    {isLoading ? 'Sending...' : 'Send'}
                   </button>
                 </div>
               </form>
