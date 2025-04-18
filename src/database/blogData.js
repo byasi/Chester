@@ -12,7 +12,7 @@ const blogs = [
         title: "",
         date: "",
         author: "",
-        image: "./assets/images/bg.jpg",
+        image: "./assets/images/about.jpg",
         detailLink: "blog_details.html",
     },
     // Add more blogs as needed
