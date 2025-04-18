@@ -58,7 +58,7 @@ export const Slider = () => {
                 </Link>
               </div>
               <div className="hero__img">
-                <img src="./assets/images/hero_big.jpg" alt="" />
+                <img src="./assets/images/blog1.jpg" alt="" />
               </div>
             </div>
           </div>
